@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi everyone, I'm BoldMocha46 🌿
 
-<!--
-**BoldMocha46/BoldMocha46** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer · Making the web a bit faster
 
-Here are some ideas to get you started:
+> Sup. Platform engineer, C++ & Python enjoyer. Writes Scala. 🍃 🧠
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a programmer. Learning by breaking. Based in Odesa, Ukraine.
+
+**What do you work with?**
+Dart, JavaScript, Python & pandas, Bash, TypeScript & React, Go & PostgreSQL.
+
+**Any fun fact?**
+I enjoy reading other people's dotfiles.
+
+**Which languages do you speak?**
+Learning Latvian.
+
+**What are you interested in?**
+Mostly CLI design, automation and CSS.
+
+**What do you do outside of code?**
+Enjoys tennis and music. Usually outside when the weather cooperates.
+
+_Always happy to talk shop._
